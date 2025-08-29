@@ -1,0 +1,209 @@
+@font-face {
+  font-family: 'Poppins';
+  src: url('Poppins-Black.ttf');
+}
+
+html {
+  height: 100%;
+  width: 100%;
+
+  transition-duration: 1s;
+  font-family: "Poppins";
+  margin: 0;
+  background:#394053;
+}
+
+
+
+#currentflag{
+
+  height:auto;
+  width:20%;
+
+  margin-right:0px;
+  
+}
+
+
+.country-items {
+  display: inline;
+  flex-direction: column;
+  
+  height: 65%;  
+  width:50%;
+  border-radius: 2rem;
+  background-color: #15152d;
+  position:absolute;
+  left:50%;
+  top:60%;
+  transform: translate(-50%, -50%);
+  margin-top:3rem;
+  
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  font-size: 300%;
+}
+
+h2 {
+  font-size: 200%;
+}
+
+h1,h2 {
+  color: #FDF5E6;
+  ;
+}
+
+h3 {
+
+  font-size: 150%;
+  color: #8f7e4f;
+}
+
+.link {
+
+  display: inline;
+  margin-right: 10rem;
+  margin-left: 10rem;
+
+}
+
+.subtitle {
+
+  margin-bottom: 2rem;
+}
+
+.title {
+  margin-top: 0;
+}
+
+header,
+nav {
+  text-align: center;
+  display:block;
+
+}
+
+header {
+  background: #839073;
+  
+}
+
+
+
+  
+a {
+  text-decoration: none;
+  color:#4d7298;
+}
+nav {
+  background: #CCCCCC;
+  margin-top: 0;
+  display:block;
+
+
+}
+
+section{
+
+  text-align:center;
+  margin:6rem;
+  color:#8E8C6D;
+  font-size:125%;
+}
+
+
+#hometoggle {
+  transition-duration: 1s;
+
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+}
+
+
+.data,#country-item-title{
+  padding-left:3rem;
+  padding-top:1rem;
+  clear:both;
+  color:#CCCCCC;
+}
+
+#country-item-title{
+  color:#FDF5E6;
+}
+
+.country {
+    display: none;
+    border: 1px solid #ccc;
+    padding: 20px;
+    background-color: white;
+    overflow:hidden;
+
+  }
+
+
+.countryFlag {
+  float: right;
+  margin-left: 10px;
+  height:40px;
+  width:70px;
+}
+
+
+#searchInput {
+    display: block;
+    margin: 0 auto;
+    height: 40px; 
+    width:90%;
+    border-radius: 1rem;
+    margin-bottom:5px;
+}
+
+
+#searchbar {
+    display: block;
+    margin: 0 auto;
+    height: 40px; 
+    width:90%;
+    border-radius: 1rem;
+    margin-bottom:5px;
+}
+
+
+
+
+#CURRENTFLAG{
+  
+  float:right;
+  height:auto;
+  width:20%;
+  display:block;
+  
+  padding:0;
+  margin:0;
+  margin-right:40px;
+  margin-top:40px;
+
+}
+
+
+#currentflag{
+
+  height:auto;
+  width:20%;
+  display:block;
+  margin:5px;
+ 
+  position:absolute;
+  float:right;
+  margin-right:40px;
+  margin-top:40px;
+  
+  
+}

@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Geo</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+
+
+</head>
+
+<body>
+
+  <div class="top">
+    <header>
+
+      <img src="icons/moon.png" id="hometoggle" onclick="changetheme();" height=6% width=2.7%>
+      <h1 class="title"> Geo</h1>
+      <h2 class="subtitle">The Number 1 Country Data Site</h2>
+
+
+    </header>
+
+    <nav>
+      <a href="index.html">
+        <h3 class="link">Home</h3>
+      </a>
+      <a href="Sources.html"> <h3 class="link">Sources</h3> </a>
+    </nav>
+  </div>
+
+
+  <div class="country-items" id="middlething">
+    <div id="CURRENTFLAG">
+      <img src="flags/flag-of-United-Kingdom.png" id="currentflag">
+    </div>
+    <h3 id="country-item-title">Uk </h3>
+
+    <h4 class="data"> Currency: <item id="currency"> </item>
+    </h4>
+
+    <h4 class="data"> Language: <item id="lang"> </item>
+    </h4>
+
+    <h4 class="data"> Bordering Territories: <item id="bord"> </item>
+    </h4>
+
+    <h4 class="data"> Capital: <item id="cap"> </item>
+    </h4>
+
+    <h4 class="data"> Demonyms: <item id="demonyms"> </item>
+    </h4>
+
+    <div id="searchbar"> 
+      <input type="text" id="searchInput" placeholder="Search...">
+    </div>
+    <div id="countriesList">
+
+      <div class="country">
+        Afghanistan
+        <img class="countryFlag" src="../flags/flag-of-Afghanistan.png" alt="Flag of Afghanistan">
+      </div>
+
+      <div class="country">
+        Albania
+        <img class="countryFlag" src="flags/flag-of-Albania.png" alt="Flag of Albania">
+      </div>
+
+      <div class="country">
+        Algeria
+        <img class="countryFlag" src="flags/flag-of-Algeria.png" alt="Flag of Algeria">
+      </div>
+
+      <div class="country">
+        Andorra
+        <img class="countryFlag" src="flags/flag-of-Andorra.png" alt="Flag of Andorra">
+      </div>
+
+      <div class="country">
+        Angola
+        <img class="countryFlag" src="flags/flag-of-Angola.png" alt="Flag of Angola">
+      </div>
+
+      <div class="country">
+        Antigua
+        <img class="countryFlag" src="flags/flag-of-Antigua.png" alt="Flag of Antigua">
+      </div>
+
+      <div class="country">
+        Argentina
+        <img class="countryFlag" src="flags/flag-of-Argentina.png" alt="Flag of Argentina">
+      </div>
+
+      <div class="country">
+        Armenia
+        <img class="countryFlag" src="flags/flag-of-Armenia.png" alt="Flag of Armenia">
+      </div>
+
+      <div class="country">
+        Australia
+        <img class="countryFlag" src="flags/flag-of-Australia.png" alt="Flag of Australia">
+      </div>
+
+      <div class="country">
+        Austria
+        <img class="countryFlag" src="flags/flag-of-Austria.png" alt="Flag of Austria">
+      </div>
+
+      <div class="country">
+        Azerbaijan
+        <img class="countryFlag" src="flags/flag-of-Azerbaijan.png" alt="Flag of Azerbaijan">
+      </div>
+
+      <div class="country">
+        Bahamas
+        <img class="countryFlag" src="flags/flag-of-Bahamas.png" alt="Flag of Bahamas">
+      </div>
+
+      <div class="country">
+        Bahrain
+        <img class="countryFlag" src="flags/flag-of-Bahrain.png" alt="Flag of Bahrain">
+      </div>
+
+      <div class="country">
+        Bangladesh
+        <img class="countryFlag" src="flags/flag-of-Bangladesh.png" alt="Flag of Bangladesh">
+      </div>
+
+      <div class="country">
+        Barbados
+        <img class="countryFlag" src="flags/flag-of-Barbados.png" alt="Flag of Barbados">
+      </div>
+
+      <div class="country">
+        Belarus
+        <img class="countryFlag" src="flags/flag-of-Belarus.png" alt="Flag of Belarus">
+      </div>
+
+      <div class="country">
+        Bhutan
+        <img class="countryFlag" src="flags/flag-of-Bhutan.png" alt="Flag of Bhutan">
+      </div>
+
+      <div class="country">
+        Bolivia
+        <img class="countryFlag" src="flags/flag-of-Bolivia.png" alt="Flag of Bolivia">
+      </div>
+
+      <div class="country">
+        Bosnia-Herzegovina
+        <img class="countryFlag" src="flags/flag-of-Bosnia-Herzegovina.png" alt="Flag of Bosnia-Herzegovina">
+      </div>
+
+      <div class="country">
+        Botswana
+        <img class="countryFlag" src="flags/flag-of-Botswana.png" alt="Flag of Botswana">
+      </div>
+
+      <div class="country">
+        Brazil
+        <img class="countryFlag" src="flags/flag-of-Brazil.png" alt="Flag of Brazil">
+      </div>
+
+      <div class="country">
+        Brunei
+        <img class="countryFlag" src="flags/flag-of-Brunei.png" alt="Flag of Brunei">
+      </div>
+
+      <div class="country">
+        Bulgaria
+        <img class="countryFlag" src="flags/flag-of-Bulgaria.png" alt="Flag of Bulgaria">
+      </div>
+
+      <div class="country">
+        Burkina-Faso
+        <img class="countryFlag" src="flags/flag-of-Burkina-Faso.png" alt="Flag of Burkina-Faso">
+      </div>
+
+      <div class="country">
+        Burundi
+        <img class="countryFlag" src="flags/flag-of-Burundi.png" alt="Flag of Burundi">
+      </div>
+
+      <div class="country">
+        Cambodia
+        <img class="countryFlag" src="flags/flag-of-Cambodia.png" alt="Flag of Cambodia">
+      </div>
+
+      <div class="country">
+        Cameroon
+        <img class="countryFlag" src="flags/flag-of-Cameroon.png" alt="Flag of Cameroon">
+      </div>
+
+      <div class="country">
+        Cabo-Verde
+        <img class="countryFlag" src="flags/flag-of-Cabo-Verde.png" alt="Flag of Cabo-Verde">
+      </div>
+
+      <div class="country">
+        Chad
+        <img class="countryFlag" src="flags/flag-of-Chad.png" alt="Flag of Chad">
+      </div>
+
+      <div class="country">
+        Chile
+        <img class="countryFlag" src="flags/flag-of-Chile.png" alt="Flag of Chile">
+      </div>
+
+      <div class="country">
+        China
+        <img class="countryFlag" src="flags/flag-of-China.png" alt="Flag of China">
+      </div>
+
+      <div class="country">
+        Colombia
+        <img class="countryFlag" src="flags/flag-of-Colombia.png" alt="Flag of Colombia">
+      </div>
+
+      <div class="country">
+        Congo-Democratic-Republic-of
+        <img class="countryFlag" src="flags/flag-of-Congo-Democratic-Republic-of.png"
+          alt="Flag of Congo-Democratic-Republic-of">
+      </div>
+
+      <div class="country">
+        Congo
+        <img class="countryFlag" src="flags/flag-of-Congo.png" alt="Flag of Congo">
+      </div>
+
+      <div class="country">
+        Costa-Rica
+        <img class="countryFlag" src="flags/flag-of-Costa-Rica.png" alt="Flag of Costa-Rica">
+      </div>
+
+      <div class="country">
+        Cote-d-Ivoire
+        <img class="countryFlag" src="flags/flag-of-Cote-d-ivoire.png" alt="Flag of Cote-d-Ivoire">
+      </div>
+
+      <div class="country">
+        Croatia
+        <img class="countryFlag" src="flags/flag-of-Croatia.png" alt="Flag of Croatia">
+      </div>
+
+      <div class="country">
+        Cuba
+        <img class="countryFlag" src="flags/flag-of-Cuba.png" alt="Flag of Cuba">
+      </div>
+
+      <div class="country">
+        Cyprus
+        <img class="countryFlag" src="flags/flag-of-Cyprus.png" alt="Flag of Cyprus">
+      </div>
+
+      <div class="country">
+        Czech Republic
+        <img class="countryFlag" src="flags/flag-of-Czech-Republic.png" alt="Flag of Czech Republic">
+      </div>
+
+      <div class="country">
+        Denmark
+        <img class="countryFlag" src="flags/flag-of-Denmark.png" alt="Flag of Denmark">
+      </div>
+
+      <div class="country">
+        Djibouti
+        <img class="countryFlag" src="flags/flag-of-Djibouti.png" alt="Flag of Djibouti">
+      </div>
+
+      <div class="country">
+        Dominica
+        <img class="countryFlag" src="flags/flag-of-Dominica.png" alt="Flag of Dominica">
+      </div>
+
+      <div class="country">
+        Dominican-Republic
+        <img class="countryFlag" src="flags/flag-of-Dominican-Republic.png" alt="Flag of Dominican-Republic">
+      </div>
+
+      <div class="country">
+        Ecuador
+        <img class="countryFlag" src="flags/flag-of-Ecuador.png" alt="Flag of Ecuador">
+      </div>
+
+      <div class="country">
+        Egypt
+        <img class="countryFlag" src="flags/flag-of-Egypt.png" alt="Flag of Egypt">
+      </div>
+
+      <div class="country">
+        El-Salvador
+        <img class="countryFlag" src="flags/flag-of-El-Salvador.png" alt="Flag of El-Salvador">
+      </div>
+
+      <div class="country">
+        Equatorial-Guinea
+        <img class="countryFlag" src="flags/flag-of-Equatorial-Guinea.png" alt="Flag of Equatorial-Guinea">
+      </div>
+
+      <div class="country">
+        Estonia
+        <img class="countryFlag" src="flags/flag-of-Estonia.png" alt="Flag of Estonia">
+      </div>
+
+      <div class="country">
+        Ethiopia
+        <img class="countryFlag" src="flags/flag-of-Ethiopia.png" alt="Flag of Ethiopia">
+      </div>
+
+      <div class="country">
+        Fiji
+        <img class="countryFlag" src="flags/flag-of-Fiji.png" alt="Flag of Fiji">
+      </div>
+
+      <div class="country">
+        Finland
+        <img class="countryFlag" src="flags/flag-of-Finland.png" alt="Flag of Finland">
+      </div>
+
+      <div class="country">
+        France
+        <img class="countryFlag" src="flags/flag-of-France.png" alt="Flag of France">
+      </div>
+
+      <div class="country">
+        Gabon
+        <img class="countryFlag" src="flags/flag-of-Gabon.png" alt="Flag of Gabon">
+      </div>
+
+      <div class="country">
+        Gambia
+        <img class="countryFlag" src="flags/flag-of-Gambia.png" alt="Flag of Gambia">
+      </div>
+
+      <div class="country">
+        Georgia
+        <img class="countryFlag" src="flags/flag-of-Georgia.png" alt="Flag of Georgia">
+      </div>
+
+      <div class="country">
+        Germany
+        <img class="countryFlag" src="flags/flag-of-Germany.png" alt="Flag of Germany">
+      </div>
+
+      <div class="country">
+        Ghana
+        <img class="countryFlag" src="flags/flag-of-Ghana.png" alt="Flag of Ghana">
+      </div>
+
+      <div class="country">
+        Greece
+        <img class="countryFlag" src="flags/flag-of-Greece.png" alt="Flag of Greece">
+      </div>
+
+      <div class="country">
+        Grenada
+        <img class="countryFlag" src="flags/flag-of-Grenada.png" alt="Flag of Grenada">
+      </div>
+
+      <div class="country">
+        Guatemala
+        <img class="countryFlag" src="flags/flag-of-Guatemala.png" alt="Flag of Guatemala">
+      </div>
+
+      <div class="country">
+        Guinea
+        <img class="countryFlag" src="flags/flag-of-Guinea.png" alt="Flag of Guinea">
+      </div>
+
+      <div class="country">
+        Guinea-Bissau
+        <img class="countryFlag" src="flags/flag-of-Guinea-Bissau.png" alt="Flag of Guinea-Bissau">
+      </div>
+
+      <div class="country">
+        Guyana
+        <img class="countryFlag" src="flags/flag-of-Guyana.png" alt="Flag of Guyana">
+      </div>
+
+      <div class="country">
+        Haiti
+        <img class="countryFlag" src="flags/flag-of-Haiti.png" alt="Flag of Haiti">
+      </div>
+
+      <div class="country">
+        Honduras
+        <img class="countryFlag" src="flags/flag-of-Honduras.png" alt="Flag of Honduras">
+      </div>
+
+      <div class="country">
+        Hungary
+        <img class="countryFlag" src="flags/flag-of-Hungary.png" alt="Flag of Hungary">
+      </div>
+
+      <div class="country">
+        Iceland
+        <img class="countryFlag" src="flags/flag-of-Iceland.png" alt="Flag of Iceland">
+      </div>
+
+      <div class="country">
+        India
+        <img class="countryFlag" src="flags/flag-of-India.png" alt="Flag of India">
+      </div>
+
+      <div class="country">
+        Indonesia
+        <img class="countryFlag" src="flags/flag-of-Indonesia.png" alt="Flag of Indonesia">
+      </div>
+
+      <div class="country">
+        Iran
+        <img class="countryFlag" src="flags/flag-of-Iran.png" alt="Flag of Iran">
+      </div>
+
+      <div class="country">
+        Iraq
+        <img class="countryFlag" src="flags/flag-of-Iraq.png" alt="Flag of Iraq">
+      </div>
+
+      <div class="country">
+        Ireland
+        <img class="countryFlag" src="flags/flag-of-Ireland.png" alt="Flag of Ireland">
+      </div>
+
+      <div class="country">
+        Israel
+        <img class="countryFlag" src="flags/flag-of-Israel.png" alt="Flag of Israel">
+      </div>
+
+      <div class="country">
+        Italy
+        <img class="countryFlag" src="flags/flag-of-Italy.png" alt="Flag of Italy">
+      </div>
+
+      <div class="country">
+        Jamaica
+        <img class="countryFlag" src="flags/flag-of-Jamaica.png" alt="Flag of Jamaica">
+      </div>
+
+      <div class="country">
+        Japan
+        <img class="countryFlag" src="flags/flag-of-Japan.png" alt="Flag of Japan">
+      </div>
+
+      <div class="country">
+        Jordan
+        <img class="countryFlag" src="flags/flag-of-Jordan.png" alt="Flag of Jordan">
+      </div>
+
+      <div class="country">
+        Kazakhstan
+        <img class="countryFlag" src="flags/flag-of-Kazakhstan.png" alt="Flag of Kazakhstan">
+      </div>
+
+      <div class="country">
+        Kenya
+        <img class="countryFlag" src="flags/flag-of-Kenya.png" alt="Flag of Kenya">
+      </div>
+
+      <div class="country">
+        Kuwait
+        <img class="countryFlag" src="flags/flag-of-Kuwait.png" alt="Flag of Kuwait">
+      </div>
+
+      <div class="country">
+        Kyrgyzstan
+        <img class="countryFlag" src="flags/flag-of-Kyrgyzstan.png" alt="Flag of Kyrgyzstan">
+      </div>
+
+      <div class="country">
+        Laos
+        <img class="countryFlag" src="flags/flag-of-Laos.png" alt="Flag of Laos">
+      </div>
+
+      <div class="country">
+        Latvia
+        <img class="countryFlag" src="flags/flag-of-Latvia.png" alt="Flag of Latvia">
+      </div>
+
+      <div class="country">
+        Lebanon
+        <img class="countryFlag" src="flags/flag-of-Lebanon.png" alt="Flag of Lebanon">
+      </div>
+
+      <div class="country">
+        Lesotho
+        <img class="countryFlag" src="flags/flag-of-Lesotho.png" alt="Flag of Lesotho">
+      </div>
+
+      <div class="country">
+        Liberia
+        <img class="countryFlag" src="flags/flag-of-Liberia.png" alt="Flag of Liberia">
+      </div>
+
+      <div class="country">
+        Libya
+        <img class="countryFlag" src="flags/flag-of-Libya.png" alt="Flag of Libya">
+      </div>
+
+      <div class="country">
+        Liechtenstein
+        <img class="countryFlag" src="flags/flag-of-Liechtenstein.png" alt="Flag of Liechtenstein">
+      </div>
+
+      <div class="country">
+        Lithuania
+        <img class="countryFlag" src="flags/flag-of-Lithuania.png" alt="Flag of Lithuania">
+      </div>
+
+      <div class="country">
+        Luxembourg
+        <img class="countryFlag" src="flags/flag-of-Luxembourg.png" alt="Flag of Luxembourg">
+      </div>
+
+      <div class="country">
+        Macedonia
+        <img class="countryFlag" src="flags/flag-of-Macedonia.png" alt="Flag of Macedonia">
+      </div>
+
+      <div class="country">
+        Madagascar
+        <img class="countryFlag" src="flags/flag-of-Madagascar.png" alt="Flag of Madagascar">
+      </div>
+
+      <div class="country">
+        Malawi
+        <img class="countryFlag" src="flags/flag-of-Malawi.png" alt="Flag of Malawi">
+      </div>
+
+      <div class="country">
+        Malaysia
+        <img class="countryFlag" src="flags/flag-of-Malaysia.png" alt="Flag of Malaysia">
+      </div>
+
+      <div class="country">
+        Maldives
+        <img class="countryFlag" src="flags/flag-of-Maldives.png" alt="Flag of Maldives">
+      </div>
+
+      <div class="country">
+        Mali
+        <img class="countryFlag" src="flags/flag-of-Mali.png" alt="Flag of Mali">
+      </div>
+
+      <div class="country">
+        Malta
+        <img class="countryFlag" src="flags/flag-of-Malta.png" alt="Flag of Malta">
+      </div>
+
+      <div class="country">
+        Mauritania
+        <img class="countryFlag" src="flags/flag-of-Mauritania.png" alt="Flag of Mauritania">
+      </div>
+
+      <div class="country">
+        Mauritius
+        <img class="countryFlag" src="flags/flag-of-Mauritius.png" alt="Flag of Mauritius">
+      </div>
+
+      <div class="country">
+        Mexico
+        <img class="countryFlag" src="flags/flag-of-Mexico.png" alt="Flag of Mexico">
+      </div>
+
+      <div class="country">
+        Moldova
+        <img class="countryFlag" src="flags/flag-of-Moldova.png" alt="Flag of Moldova">
+      </div>
+
+      <div class="country">
+        Monaco
+        <img class="countryFlag" src="flags/flag-of-Monaco.png" alt="Flag of Monaco">
+      </div>
+
+      <div class="country">
+        Mongolia
+        <img class="countryFlag" src="flags/flag-of-Mongolia.png" alt="Flag of Mongolia">
+      </div>
+
+      <div class="country">
+        Montenegro
+        <img class="countryFlag" src="flags/flag-of-Montenegro.png" alt="Flag of Montenegro">
+      </div>
+
+      <div class="country">
+        Morocco
+        <img class="countryFlag" src="flags/flag-of-Morocco.png" alt="Flag of Morocco">
+      </div>
+
+      <div class="country">
+        Mozambique
+        <img class="countryFlag" src="flags/flag-of-Mozambique.png" alt="Flag of Mozambique">
+      </div>
+
+      <div class="country">
+        Namibia
+        <img class="countryFlag" src="flags/flag-of-Namibia.png" alt="Flag of Namibia">
+      </div>
+
+      <div class="country">
+        Nepal
+        <img class="countryFlag" src="flags/flag-of-Nepal.png" alt="Flag of Nepal">
+      </div>
+
+      <div class="country">
+        Netherlands
+        <img class="countryFlag" src="flags/flag-of-Netherlands.png" alt="Flag of Netherlands">
+      </div>
+
+      <div class="country">
+        New-Zealand
+        <img class="countryFlag" src="flags/flag-of-New-Zealand.png" alt="Flag of New-Zealand">
+      </div>
+
+      <div class="country">
+        Nicaragua
+        <img class="countryFlag" src="flags/flag-of-Nicaragua.png" alt="Flag of Nicaragua">
+      </div>
+
+      <div class="country">
+        Niger
+        <img class="countryFlag" src="flags/flag-of-Niger.png" alt="Flag of Niger">
+      </div>
+
+      <div class="country">
+        Nigeria
+        <img class="countryFlag" src="flags/flag-of-Nigeria.png" alt="Flag of Nigeria">
+      </div>
+
+      <div class="country">
+        Norway
+        <img class="countryFlag" src="flags/flag-of-Norway.png" alt="Flag of Norway">
+      </div>
+
+      <div class="country">
+        Oman
+        <img class="countryFlag" src="flags/flag-of-Oman.png" alt="Flag of Oman">
+      </div>
+
+      <div class="country">
+        Pakistan
+        <img class="countryFlag" src="flags/flag-of-Pakistan.png" alt="Flag of Pakistan">
+      </div>
+
+      <div class="country">
+        Palestine
+        <img class="countryFlag" src="flags/flag-of-Palestine.png" alt="Flag of Palestine">
+      </div>
+
+      <div class="country">
+        Panama
+        <img class="countryFlag" src="flags/flag-of-Panama.png" alt="Flag of Panama">
+      </div>
+
+      <div class="country">
+        Papua-New-Guinea
+        <img class="countryFlag" src="flags/flag-of-Papua-New-Guinea.png" alt="Flag of Papua-New-Guinea">
+      </div>
+
+      <div class="country">
+        Paraguay
+        <img class="countryFlag" src="flags/flag-of-Paraguay.png" alt="Flag of Paraguay">
+      </div>
+
+      <div class="country">
+        Peru
+        <img class="countryFlag" src="flags/flag-of-Peru.png" alt="Flag of Peru">
+      </div>
+
+      <div class="country">
+        Philippines
+        <img class="countryFlag" src="flags/flag-of-Philippines.png" alt="Flag of Philippines">
+      </div>
+
+      <div class="country">
+        Poland
+        <img class="countryFlag" src="flags/flag-of-Poland.png" alt="Flag of Poland">
+      </div>
+
+      <div class="country">
+        Portugal
+        <img class="countryFlag" src="flags/flag-of-Portugal.png" alt="Flag of Portugal">
+      </div>
+
+      <div class="country">
+        Qatar
+        <img class="countryFlag" src="flags/flag-of-Qatar.png" alt="Flag of Qatar">
+      </div>
+
+      <div class="country">
+        Romania
+        <img class="countryFlag" src="flags/flag-of-Romania.png" alt="Flag of Romania">
+      </div>
+
+      <div class="country">
+        Russia
+        <img class="countryFlag" src="flags/flag-of-Russia.png" alt="Flag of Russia">
+      </div>
+
+      <div class="country">
+        Rwanda
+        <img class="countryFlag" src="flags/flag-of-Rwanda.png" alt="Flag of Rwanda">
+      </div>
+
+      <div class="country">
+        Samoa
+        <img class="countryFlag" src="flags/flag-of-Samoa.png" alt="Flag of Samoa">
+      </div>
+
+      <div class="country">
+        San-Marino
+        <img class="countryFlag" src="flags/flag-of-San-Marino.png" alt="Flag of San-Marino">
+      </div>
+
+      <div class="country">
+        Saudi-Arabia
+        <img class="countryFlag" src="flags/flag-of-Saudi-Arabia.png" alt="Flag of Saudi-Arabia">
+      </div>
+
+      <div class="country">
+        Senegal
+        <img class="countryFlag" src="flags/flag-of-Senegal.png" alt="Flag of Senegal">
+      </div>
+
+      <div class="country">
+        Serbia
+        <img class="countryFlag" src="flags/flag-of-Serbia.png" alt="Flag of Serbia">
+      </div>
+
+      <div class="country">
+        Seychelles
+        <img class="countryFlag" src="flags/flag-of-Seychelles.png" alt="Flag of Seychelles">
+      </div>
+
+      <div class="country">
+        Sierra-Leone
+        <img class="countryFlag" src="flags/flag-of-Sierra-Leone.png" alt="Flag of Sierra-Leone">
+      </div>
+
+      <div class="country">
+        Singapore
+        <img class="countryFlag" src="flags/flag-of-Singapore.png" alt="Flag of Singapore">
+      </div>
+
+      <div class="country">
+        Slovakia
+        <img class="countryFlag" src="flags/flag-of-Slovakia.png" alt="Flag of Slovakia">
+      </div>
+
+      <div class="country">
+        Slovenia
+        <img class="countryFlag" src="flags/flag-of-Slovenia.png" alt="Flag of Slovenia">
+      </div>
+
+      <div class="country">
+        South-Africa
+        <img class="countryFlag" src="flags/flag-of-South-Africa.png" alt="Flag of South-Africa">
+      </div>
+
+      <div class="country">
+        Korea-South
+        <img class="countryFlag" src="flags/flag-of-Korea-South.png" alt="Flag of Korea-South">
+      </div>
+
+      <div class="country">
+        Korea-North
+        <img class="countryFlag" src="flags/flag-of-Korea-North.png" alt="Flag of Korea-North">
+      </div>
+
+      <div class="country">
+        Spain
+        <img class="countryFlag" src="flags/flag-of-Spain.png" alt="Flag of Spain">
+      </div>
+
+      <div class="country">
+        Sri-Lanka
+        <img class="countryFlag" src="flags/flag-of-Sri-Lanka.png" alt="Flag of Sri-Lanka">
+      </div>
+
+      <div class="country">
+        St-Kitts-Nevis
+        <img class="countryFlag" src="flags/flag-of-St-kitts-nevis.png" alt="Flag of St-Kitts-Nevis">
+      </div>
+
+      <div class="country">
+        St-Lucia
+        <img class="countryFlag" src="flags/flag-of-St-Lucia.png" alt="Flag of St-Lucia">
+      </div>
+
+      <div class="country">
+        St-Vincent-the-Grenadines
+        <img class="countryFlag" src="flags/flag-of-St-Vincent-the-Grenadines.png"
+          alt="Flag of St-Vincent-the-Grenadines">
+      </div>
+
+      <div class="country">
+        Sudan
+        <img class="countryFlag" src="flags/flag-of-Sudan.png" alt="Flag of Sudan">
+      </div>
+
+      <div class="country">
+        Suriname
+        <img class="countryFlag" src="flags/flag-of-Suriname.png" alt="Flag of Suriname">
+      </div>
+
+      <div class="country">
+        Swaziland
+        <img class="countryFlag" src="flags/flag-of-Swaziland.png" alt="Flag of Swaziland">
+      </div>
+
+      <div class="country">
+        Sweden
+        <img class="countryFlag" src="flags/flag-of-Sweden.png" alt="Flag of Sweden">
+      </div>
+
+      <div class="country">
+        Switzerland
+        <img class="countryFlag" src="flags/flag-of-Switzerland.png" alt="Flag of Switzerland">
+      </div>
+
+      <div class="country">
+        Syria
+        <img class="countryFlag" src="flags/flag-of-Syria.png" alt="Flag of Syria">
+      </div>
+
+      <div class="country">
+        Taiwan
+        <img class="countryFlag" src="flags/flag-of-Taiwan.png" alt="Flag of Taiwan">
+      </div>
+
+      <div class="country">
+        Tajikistan
+        <img class="countryFlag" src="flags/flag-of-Tajikistan.png" alt="Flag of Tajikistan">
+      </div>
+
+      <div class="country">
+        Tanzania
+        <img class="countryFlag" src="flags/flag-of-Tanzania.png" alt="Flag of Tanzania">
+      </div>
+
+      <div class="country">
+        Thailand
+        <img class="countryFlag" src="flags/flag-of-Thailand.png" alt="Flag of Thailand">
+      </div>
+
+      <div class="country">
+        Timor-Leste
+        <img class="countryFlag" src="flags/flag-of-Timor-Leste.png" alt="Flag of Timor-Leste">
+      </div>
+
+      <div class="country">
+        Togo
+        <img class="countryFlag" src="flags/flag-of-Togo.png" alt="Flag of Togo">
+      </div>
+
+      <div class="country">
+        Tonga
+        <img class="countryFlag" src="flags/flag-of-Tonga.png" alt="Flag of Tonga">
+      </div>
+
+      <div class="country">
+        Trinidad-and-Tobago
+        <img class="countryFlag" src="flags/flag-of-Trinidad-and-Tobago.png" alt="Flag of Trinidad-and-Tobago">
+      </div>
+
+      <div class="country">
+        Tunisia
+        <img class="countryFlag" src="flags/flag-of-Tunisia.png" alt="Flag of Tunisia">
+      </div>
+
+      <div class="country">
+        Turkey
+        <img class="countryFlag" src="flags/flag-of-Turkey.png" alt="Flag of Turkey">
+      </div>
+
+      <div class="country">
+        Turkmenistan
+        <img class="countryFlag" src="flags/flag-of-Turkmenistan.png" alt="Flag of Turkmenistan">
+      </div>
+
+      <div class="country">
+        Uganda
+        <img class="countryFlag" src="flags/flag-of-Uganda.png" alt="Flag of Uganda">
+      </div>
+
+      <div class="country">
+        Ukraine
+        <img class="countryFlag" src="flags/flag-of-Ukraine.png" alt="Flag of Ukraine">
+      </div>
+
+      <div class="country">
+        United-Arab-Emirates
+        <img class="countryFlag" src="flags/flag-of-United-Arab-Emirates.png" alt="Flag of United-Arab-Emirates">
+      </div>
+
+      <div class="country">
+        United-Kingdom
+        <img class="countryFlag" src="flags/flag-of-United-kingdom.png" alt="Flag of United-Kingdom">
+      </div>
+
+      <div class="country">
+        United-States-of-America
+        <img class="countryFlag" src="flags/flag-of-United-States-of-America.png"
+          alt="Flag of United-States-of-America">
+      </div>
+
+      <div class="country">
+        Uruguay
+        <img class="countryFlag" src="flags/flag-of-Uruguay.png" alt="Flag of Uruguay">
+      </div>
+
+      <div class="country">
+        Uzbekistan
+        <img class="countryFlag" src="flags/flag-of-Uzbekistan.png" alt="Flag of Uzbekistan">
+      </div>
+
+      <div class="country">
+        Venezuela
+        <img class="countryFlag" src="flags/flag-of-Venezuela.png" alt="Flag of Venezuela">
+      </div>
+
+      <div class="country">
+        Vietnam
+        <img class="countryFlag" src="flags/flag-of-Vietnam.png" alt="Flag of Vietnam">
+      </div>
+
+      <div class="country">
+        Yemen
+        <img class="countryFlag" src="flags/flag-of-Yemen.png" alt="Flag of Yemen">
+      </div>
+
+      <div class="country">
+        Zambia
+        <img class="countryFlag" src="flags/flag-of-Zambia.png" alt="Flag of Zambia">
+      </div>
+
+      <div class="country">
+        Zimbabwe
+        <img class="countryFlag" src="flags/flag-of-Zimbabwe.png" alt="Flag of Zimbabwe">
+      </div>
+    </div>
+
+  </div>
+
+
+  <div id = "logo"> 
+  <a href="/index.html"> <img src ="rlogo.png"> </a>
+  </div>
+
+</body>
+
+
+</html>
+
+
+
+<script>
+
+  function changeCSSFilePath(path, newPath) {
+    const cssLink = document.querySelector(path);
+    cssLink.href = newPath;
+  }
+  function changetheme() {
+
+    // Get the image element by its id'
+    const imgElement = document.getElementById('hometoggle');
+    const currentSrc = imgElement.getAttribute('src');
+
+    console.log(currentSrc);
+
+    if (currentSrc === "icons/moon.png") {
+      changeCSSFilePath('link[href="style.css"]', "styledark.css");
+      imgElement.setAttribute('src', 'icons/sun.png');
+    }
+
+    else if (currentSrc === "icons/sun.png") {
+      changeCSSFilePath('link[href="styledark.css"]', "style.css");
+      imgElement.setAttribute('src', 'icons/moon.png');
+    }
+  }
+  function apirequest(link, num, item) {
+    return fetch(link)
+      .then(response => response.json())
+      .then(data => {
+        const info = data;
+        const dataItem = info[num][item];
+        let l3 = JSON.stringify(dataItem)
+          .replace("{", "")
+          .replace("}", "")
+          .replace(/"/g, "");
+
+        return l3;
+      })
+      .catch(error => {
+        console.log('Error:', error);
+      });
+  }
+
+  apirequest("https://restcountries.com/v3.1/name/GB", 0, "currencies")
+    .then(currencies => {
+      document.getElementById('currency').innerHTML = currencies
+    });
+  apirequest("https://restcountries.com/v3.1/name/GB", 0, "languages")
+    .then(language => {
+      document.getElementById('lang').innerHTML = language
+    });
+  apirequest("https://restcountries.com/v3.1/name/GB", 0, "borders")
+    .then(bord => {
+      document.getElementById('bord').innerHTML = bord
+    });
+  apirequest("https://restcountries.com/v3.1/name/GB", 0, "capital")
+    .then(capital => {
+      document.getElementById('cap').innerHTML = capital
+    });
+  apirequest(`https://restcountries.com/v3.1/name/GB`, 0, "demonyms")
+    .then(dem => {
+      document.getElementById('demonyms').innerHTML = dem
+    });
+
+  
+  document.addEventListener('DOMContentLoaded', function () {
+    var searchInput = document.getElementById('searchInput');
+    var countries = document.getElementsByClassName('country');
+
+    searchInput.addEventListener('input', function () {
+      var filter = this.value.toLowerCase();
+
+      // Hide all country boxes
+      Array.from(countries).forEach(function (country) {
+        country.style.display = 'none';
+      });
+
+      // Show matching country boxes
+      if (filter.trim() !== '') {
+        Array.from(countries).forEach(function (country) {
+          var countryName = country.textContent.toLowerCase();
+          if (countryName.includes(filter)) {
+            country.style.display = 'block';
+          }
+        });
+      }
+    });
+  });
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var countries = document.getElementsByClassName('country');
+
+    for (var i = 0; i < countries.length; i++) {
+      var country = countries[i];
+
+      country.addEventListener('click', function () {
+        var countryName = this.textContent.trim();
+        console.log(countryName);
+        var inputElement = document.getElementById('searchInput');
+        inputElement.value = '';
+        Array.from(countries).forEach(function (country) {
+          country.style.display = 'none';
+        });
+        const imgElement = document.getElementById('currentflag');
+        const currentSrc = imgElement.getAttribute('src');
+        const countryNameElement = document.getElementById('country-item-title');
+        countryNameElement.textContent = countryName;
+        imgElement.setAttribute('src', `flags/flag-of-${countryName}.png`);
+        apirequest(`https://restcountries.com/v3.1/name/${countryName}`, 0, "currencies")
+          .then(currencies => {
+            document.getElementById('currency').innerHTML = currencies
+          });
+        apirequest(`https://restcountries.com/v3.1/name/${countryName}`, 0, "languages")
+          .then(language => {
+            document.getElementById('lang').innerHTML = language
+          });
+        apirequest(`https://restcountries.com/v3.1/name/${countryName}`, 0, "borders")
+          .then(bord => {
+            document.getElementById('bord').innerHTML = bord
+          });
+        apirequest(`https://restcountries.com/v3.1/name/${countryName}`, 0, "demonyms")
+          .then(dem => {
+            document.getElementById('demonyms').innerHTML = dem
+          });
+
+
+        apirequest(`https://restcountries.com/v3.1/name/${countryName}`, 0, "capital")
+          .then(capital => {
+            document.getElementById('cap').innerHTML = capital
+          });
+      });
+    }
+  });
+</script>
+
+
+<style>
+
+  @media only screen and (max-width: 600px) {
+
+  #hometoggle{
+
+    height:10%;
+    width:13%;
+  }
+
+
+
+  #logo{
+
+    position:fixed;
+    bottom:50px;
+    left:10px;
+    width:8%;
+    height:8%;
+  }
+
+
+
+	body{width:115%}
+
+     .country-items {
+	margin-top:17rem;
+        display: inline;
+          
+        height: 80%;  
+        width:80%;
+        border-radius: 2rem;
+        background-color: #fffffa;
+
+	
+
+	
+
+
+      }
+
+
+
+	nav{
+	width:100%;
+
+	}
+
+	
+	h4{font-size:70%}
+  }
+</style>
+
+

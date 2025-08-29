@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <script src="https://kit.fontawesome.com/f83b229ef4.js" crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta name="description" content="Riyan's Domain serves as a hub for some of my projects">
+  <meta name="keywords"
+    content="Muhammad Riyan Tahir,Riyan,Ryan,Domain, web developer, web designer, freelance developer, responsive websites, website design, HTML, CSS, JavaScript,projects,photography,hub,clean,minimalist,portfolio,portfolio website,portfolio website design,portfolio website development,portfolio website development,portfolio website development,portfolio website development,riyan,riyan's domain,riyan,riyan,RIYAN">
+
+  <link href="style.css" rel="stylesheet" type="text/css" id="cssPath" />
+  <title>Riyan's Domain</title>
+  <meta name=" description" content="Content goes here.">
+  <link rel="icon" href="images/R.png" height=50% width=50%>
+
+
+
+  <script>
+
+    function changeCSS(head, newcss) {
+
+      head.setAttribute("href", newcss)
+    }
+
+
+    function loading() {
+      
+      if (localStorage.getItem("colourMode") === null) {
+        localStorage.setItem('colourMode', "style.css");
+      }
+
+      
+      var cssPath = localStorage.getItem("colourMode");
+
+      
+      var header = document.getElementById("cssPath");
+
+      
+
+      header.setAttribute("href", localStorage.getItem("colourMode"))
+
+
+      console.log(localStorage.getItem("colourMode"))
+      if (localStorage.getItem("colourMode") == "style.css") {
+
+
+        document.getElementById("colourtoggle").textContent = "Light Mode"
+      }
+
+      else {
+
+        console.log("ji")
+        document.getElementById("colourtoggle").textContent = "Dark Mode"
+
+      }
+    }
+
+    function changeTheme() {
+
+      button = document.getElementById("colourtoggle")
+
+
+      if (button.textContent == "Light Mode") {
+
+        localStorage.setItem('colourMode', "styleLight.css");
+        button.textContent = "Dark Mode"
+        header = document.getElementById("cssPath")
+        changeCSS(header, localStorage.getItem("colourMode"))
+      }
+
+      else if (button.textContent == "Dark Mode") {
+
+        localStorage.setItem('colourMode', "style.css");
+        button.textContent = "Light Mode"
+        header = document.getElementById("cssPath")
+        changeCSS(header, localStorage.getItem("colourMode"))
+      }
+
+    }
+
+  </script>
+
+</head>
+
+<body onload="loading()">
+
+  <div class="header-stuff">
+    <div id="riyan">
+      <h2 class="head">Riyan's Domain</h2>
+    </div>
+    <div id="home">
+      <a href="index.html">
+        <h2 class="head">Home</h2>
+      </a>
+    </div>
+    <div id="projects">
+      <a href="#project-title" id="project-content-link">
+        <h2 class="head">Projects</h2>
+      </a>
+    </div>
+    <div id="diary-nav">
+      <a href="Diary.html" id="diary-content-link">
+        <h2 class="head">Diary/Logs</h2>
+      </a>
+
+
+
+
+    </div>
+
+
+    <div class="dropdown" id="option-nav">
+      <a class="dropbtn">
+        <h2> Options</h2>
+      </a>
+      <div class="dropdown-content">
+        <h2> <a onclick="changeTheme()" id="colourtoggle">Dark Mode</a> </h2>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div id="about">
+
+      <h1 class="title">Riyan ~ Professional Tech Guy </h1>
+      <h2 class="sub-text">I make tech projects for fun.</h2>
+      <i class="fa-solid fa-play fa-beat fa-2xl" onclick="play();CLICKED()" id="icon"></i>
+
+
+
+
+    </div>
+  </div>
+
+  <div class="project-section">
+    <h1 class="title" id="project-title">My Projects</h1>
+    <h5 class="sub-text">psst- this isn't everything, there's more possibly on github or in the works!</h5>
+    <div id="project-content">
+
+
+
+
+      <div class="project-item">
+
+        <h1 class="project-image" id="Diary-image">Diary </h1>
+
+        <p class="title">My Diary </p>
+        <p class="sub-text"> A diary about my life + website log.</p>
+
+        <a href="Diary.html"><button class="button" id="Diary-button">View my Diary! <i
+              class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+
+
+
+
+
+      <div class="project-item">
+
+        <img src="images/icon.png" height=100 width=110 class="project-image" id="gun-image"
+          style="border-radius: 25px;">
+
+        <p class="title"> Flappy Bird But With A Gun </p>
+        <p class="sub-text">Just like the original but less polished and with a gun. My L6 Software development software project.  </p>
+
+        <a href="flappy.html"><button class="button" id="gun-button">Play Now! <i
+              class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+
+
+
+
+      <div class="project-item">
+
+        <img src="images/world-logo.gif" height=100 width=110 class="project-image" id="world-image">
+
+        <p class="title"> World Bot </p>
+        <p class="sub-text"> World is a discord bot, made for geography trivia and facts! </p>
+
+        <a href="https://discord.com/oauth2/authorize?client_id=1002453561877213215&permissions=2147534912&scope=bot"><button
+            class="button" id="world-button">Invite World Bot to your server! <i
+              class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+
+
+      <div class="project-item">
+
+        <h1 style="color:#ef6f6c;" class="project-image" id="geo-image">GEO </h1>
+
+        <p class="title">GEO</p>
+        <p class="sub-text"> GEO is a website that presents reliable and up to date info on all countries! My L6 Software Development Web project</p>
+
+        <a href="/Geo/index.html"><button class="button" id="geo-button">Visit GEO <i
+              class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+
+
+      <div class="project-item">
+
+        <img src="images/m2.png" height=100 width=110 class="project-image" id="slayer-image">
+        <p class="title"> BraveSlayer II </p>
+        <p class="sub-text"> The <b>Greatest</b> clicker game of all time</p>
+
+        <a href="BraveSlayer2/index.html"><button class="button" id="slayer-button">Play BraveSlayer II <i
+              class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+
+      <div class="project-item">
+
+        <img src="images/science-lab.png" height=100 width=130 class="project-image" id="science-image">
+
+        <p class="title"> Riyan's Lab </p>
+        <p class="sub-text"> Revision material for national 4/5 sciences, this is an unfinished project. </p>
+
+        <a href="Lab/index.html"><button class="button" id="science-button">Visit Riyan's Lab <i
+              class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+
+      <div class="project-item">
+        <img src="images/star-spinning.gif" height=100 width=130 class="project-image" id="arcade-image">
+        <p class="title"> Riyan's Speed Arcade </p>
+        <p class="sub-text"> An ugly website with my poor speedruns </p>
+        <a href="Arcade/index.html"><button class="button" id="arcade-button">Visit Riyan's Speed
+            Arcade <i class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+      <div class="project-item">
+        <img src="images/stars.gif" height=100 width=100 class="project-image" id="universe-image">
+        <p class="title"> Riyan Website Universe </p>
+        <p class="sub-text"> An older version of Riyan's Domain </p>
+        <a href="/Universe/index.html"><button class="button" id="universe-button">Visit The
+            Riyan
+            Website Universe <i class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+
+      <div class="project-item">
+        <img src="images/bear.png" height=100 width=130 class="project-image" id="polar-image">
+        <p class="title"> Riyan's Polar Bear Site </p>
+        <p class="sub-text"> I did this for biology homework in 3rd year. </p>
+        <a href="polarbears/index.html"><button class="button" id="polar-button">Visit Riyan's Polar Bear
+            Site <i class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+
+      <div class="project-item">
+        <img src="images/night.png" height=100 width=130 class="project-image" id="gallery-image"
+          style="border-radius: 25px;">
+        <p class="title"> Riyan's Gallery </p>
+        <p class="sub-text"> A digital gallery of my awful photos throughout s2/s3. </p>
+        <a href="Photography/index.html"><button class="button" id="gallery-button">Visit Riyan's Gallery
+            <i class="fa-solid fa-square-arrow-up-right"></i></button></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <div class="footer-content">
+
+      <h1 class="title">Socials</h1>
+
+      <a href=https://discordapp.com/users/656171509546745871>
+        <h3 class="footer-link"> <i class="fa-brands fa-discord"></i> Discord</h3>
+      </a>
+      <a href="https://github.com/ReeYan69">
+        <h3 class="footer-link"><i class="fa-brands fa-github"></i> GitHub</h3>
+      </a>
+      <a href="https://steamcommunity.com/profiles/76561199174729937/">
+        <h3 class="footer-link"><i class="fa-brands fa-steam"></i> Steam</h3>
+      </a>
+    </div>
+    <div class="footer-content">
+
+      <h1 class="title">Credits</h1>
+      <div class="footer-link">
+        <h3>© Riyan's Domain 2023</h3>
+      <h3>Made with  <i class="fa-solid fa-heart fa-beat" id="heart"></i></h3>
+      <h3>Take care Polar Bear </h3>
+        <h3>- Riyan</h3>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <!DOCTYPE html>
+</body>
+
+</html>
+<style>
+  .highlight {
+    transform: translateY(-2.1rem);
+    transition-duration: 0.6s;
+  }
+
+  @media only screen and (min-device-width : 320px) and (max-device-width : 480px) {
+    .header {
+      position: relative;
+    }
+
+    .main-content {
+      margin-top: 4rem;
+      min-height: 50vh;
+    }
+
+    .project-section {
+      margin-top: 8rem;
+      min-height: 50vh;
+    }
+
+    .project-item {
+      margin-right: 0;
+      margin-left: 0;
+      width: 21rem;
+    }
+
+  }
+</style>
+<script>
+
+
+
+
+  function shifter(button, image) {
+    button = document.getElementById(button);
+    image = document.getElementById(image);
+
+    button.addEventListener('mouseover', function () {
+      image.classList.add('highlight');
+    });
+
+    button.addEventListener('mouseout', function () {
+      image.classList.remove('highlight');
+    });
+  };
+
+
+  var playing = 0
+  var music = new Audio('ambient.mp3')
+  music.volume = 0.4
+  function play() {
+
+    if (playing == 0) {
+      music.play()
+      playing = 1
+    }
+    else {
+      music.pause()
+      playing = 0
+    }
+  }
+
+
+  icon = document.getElementById("icon")
+  function CLICKED() {
+    if (icon.classList.contains("fa-pause")) {
+      icon.classList.remove("fa-pause");
+      icon.classList.add("fa-play");
+    } 
+    
+    else {
+      icon.classList.remove("fa-play");
+      icon.classList.add("fa-pause");
+
+
+      }
+
+  }
+  shifter("world-button", "world-image");
+  shifter("polar-button", "polar-image");
+  shifter("science-button", "science-image");
+  shifter("slayer-button", "slayer-image")
+  shifter("gallery-button", "gallery-image")
+  shifter("arcade-button", "arcade-image")
+  shifter("universe-button", "universe-image")
+  shifter("gun-button", "gun-image")
+  shifter("geo-button", "geo-image")
+  shifter("Diary-button", "Diary-image")
+</script>
+
+
+
+<style>
+
+</style>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Geo</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+
+
+  <script>
+    function changeCSSFilePath(path, newPath) {
+      const cssLink = document.querySelector(path);
+      cssLink.href = newPath;
+    }
+    function changetheme() {
+
+    
+      const imgElement = document.getElementById('hometoggle');
+      const currentSrc = imgElement.getAttribute('src');
+
+      console.log(currentSrc);
+
+      if (currentSrc === "icons/moon.png") {
+        changeCSSFilePath('link[href="style.css"]', "styledark.css");
+        imgElement.setAttribute('src', 'icons/sun.png');
+      }
+
+      else if (currentSrc === "icons/sun.png") {
+        changeCSSFilePath('link[href="styledark.css"]', "style.css");
+        imgElement.setAttribute('src', 'icons/moon.png');
+
+
+      }
+    }
+
+  </script>
+</head>
+
+<body>
+  <div class = "top"> 
+    <header>
+  
+      <img src="icons/moon.png" id="hometoggle" onclick="changetheme();" height=6% width=2.7%>
+      <h1 class="title"> Geo</h1>
+      <h2 class="subtitle">The Number 1 Country Data Site</h2>
+  
+  
+    </header>
+  
+    <nav> 
+      <a href="practice.html"><h3 class="link">Data</h3></a>
+      <a href="Sources.html"> <h3 class="link">Sources</h3> </a>
+    </nav>
+  </div>
+
+  <main>
+    <section>
+      <h4>Geo  is  a  tool  which  makes  use  of  the  countryRest  API  in  order  to  make  gathering  data 
+ on  countries  as  easy  as  pressing  a  button  a  few  times.  Simply  visit  our  <a href="practice.html"> data  </a> page  and  use  the  search  tool  to  find  what  you  need</h4>
+      
+    </section>
+
+
+    
+  </main>
+
+  <div id = "logo"> 
+  <a href="/index.html"> <img src ="rlogo.png"> </a>
+  </div>
+</body>
+
+
+</html>
+
+
+
+<style>
+
+  @media only screen and (max-width: 600px) {
+
+  #hometoggle{
+
+    height:10%;
+    width:13%;
+  }
+
+
+
+  #logo{
+
+    position:fixed;
+    bottom:50px;
+    left:10px;
+    width:8%;
+    height:8%;
+  }
+
+
+
+	body{width:102%;}
+
+     .country-items {
+	margin-top:25rem;
+        display: inline;
+          
+        height: 90%;  
+        width:80%;
+        border-radius: 2rem;
+        background-color: #fffffa;
+
+
+      }
+
+
+
+	nav{
+	width:100%;
+
+	}
+
+	
+	h4{font-size:70%}
+  }
+</style>

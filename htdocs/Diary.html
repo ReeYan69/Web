@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <script src="https://kit.fontawesome.com/f83b229ef4.js" crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta name="description" content="Riyan's Domain serves as a hub for some of my projects" <="" meta="">
+  <link href="style.css" rel="stylesheet" type="text/css" id="cssPath" />
+  <title>Riyan's Domain</title>
+  <link rel="icon" href="images/R.png" height=50% width=50%>
+
+
+
+</head>
+
+  <script>
+
+    function changeCSS(head, newcss) {
+
+      head.setAttribute("href", newcss)
+    }
+
+
+    function loading() {
+    
+      if (localStorage.getItem("colourMode") === null) {
+        localStorage.setItem('colourMode', "style.css");
+      }
+
+   
+      var cssPath = localStorage.getItem("colourMode");
+
+     
+      var header = document.getElementById("cssPath");
+
+
+      console.log(localStorage.getItem("colourMode"))
+      header.setAttribute("href", localStorage.getItem("colourMode"))
+
+
+      console.log(localStorage.getItem("colourMode"))
+      if (localStorage.getItem("colourMode") == "style.css") {
+
+
+        document.getElementById("colourtoggle").textContent = "Light Mode"
+      }
+
+      else {
+
+        console.log("ji")
+        document.getElementById("colourtoggle").textContent = "Dark Mode"
+
+      }
+    }
+
+    function changeTheme() {
+
+      button = document.getElementById("colourtoggle")
+
+
+      if (button.textContent == "Light Mode") {
+
+        localStorage.setItem('colourMode', "styleLight.css");
+        button.textContent = "Dark Mode"
+        header = document.getElementById("cssPath")
+        changeCSS(header, localStorage.getItem("colourMode"))
+      }
+
+      else if (button.textContent == "Dark Mode") {
+
+        localStorage.setItem('colourMode', "style.css");
+        button.textContent = "Light Mode"
+        header = document.getElementById("cssPath")
+        changeCSS(header, localStorage.getItem("colourMode"))
+      }
+
+    }
+
+  </script>
+
+  
+ 
+<script>
+
+  var count = 0 
+
+  dates = {
+
+    "data":[
+
+      {
+
+        "date": "26/06/24",
+        "content": "Today I have made a diary for my website. I am currently questioning if the arrows should glow blue, or white, if I do blue then it lines up with the date colour, but then there might be too much blue, if I do white its consistent with the navigation bars white glow.\nI dont know how often I'll update this, but I'll try to remember this exists from time to time."
+      },
+
+      {
+
+        "date": "27/06/24",
+        "content":"I feel quite content with how this diary page currenty looks, Some small minor changes may be made but for now, itll roughly stay like this. For today I plan on making a cv, and start applying for jobs. yay. I need the experience and summer would be the best time to get it, without any school in the way. Plus, I'd really like to help my family out in some way, perhaps a job is the way to go about it."
+
+      },
+
+      {
+
+        "date": "27/06/24 - EOD",
+        "content":"I did not make a cv today, I decided to put it on hold until the weekend, I just want to relax for a bit. I implemented options and light mode to the website today, it took way longer than it should of, debugging for web can be an absolute pain, barely any error messages. Small typo took me 10 minutes to fix. Everything is implemented now though thankfully, the options tab will most likely be used for account information as well whenever I have a need for accounts. Today felt like a lot but it also felt like nothing, something interesting that occured was finding out my annoying neighbour died, it happened quite a while ago actually, but I found out today."
+      },
+      
+      {
+           "date": "28/06/24",
+           "content": "I made some minor changes to some of my older projects today, making them better mobile suitable. I also played some Pokemon Go today, a metagross spawned at my home which was crazy, and then around 2 hours later a shiny spawned! it was a clamperl, I also caught a shiny magnemite a few days earlier as well, I should buy a lottery ticket. Overall, not much happened. Meh day."
+      
+      
+      },
+
+      {
+           "date": "29/06/24",
+           "content": "today was genuinely just nothing. stayed in my room, procrastinated stuff like making a cv, and I keep putting one of my projects on hold. The loneliness of summer break is starting to kick in, I lack hobbies outside of tech, plus don't really have anyone to have conversation with, it gets quite depressing sometimes. oh well, things will get better eventually, I hope."
+
+
+     },
+     
+     
+     {
+           "date": "30/06/24",
+           "content": "I finally made a cv, and I also applied to some jobs. I don't remember how many I applied for, but I got an interview for one already!!!, it was weirdly fast the resposnse, an interview was decided around 2 minutes after I applied, hopefully I'll survive the interview with both my kidneys in tact. I'm quite nervous about doing real work, but its an opportunity to gain experience, get paid, and do something, so its quite exciting as well. If I get the job, then I hope I can do it properly and right. I also think my cv is pretty cool as well. P.S: I changed the heart in the credits to beat and match the website colour scheme! "
+      
+      
+      },
+     
+     
+     {
+           "date": "01/07/24",
+           "content": "new month, yay, the years are starting to go by really quickly. like what happened in 2023? I dunno it just went by, 2022? again, I dunno, and knowing we're closer to the end of 2024 than we are the beginning, what has happened? whats there to show for it? I dunno. interesting to think about. As for today though, nothing happened, maybe thats why the years feel like nothing, because I do nothing. nobody really talked to me today at all, pretty lonely. nothings changed. sobs. I should try picking up new hobbies but, I just don't care about things outside tech. I don't like being lonely. I miss the people I find close, are they really that close though if I could just disappear? oh well."
+      
+      
+      }
+,
+     
+     
+     {
+           "date": "02/07/24",
+           "content": "severe loneliness. severe nothingness. ugh. One day, I want to have a family, I want to have a home, a cozy home for my family. I want a cat, and I will name that cat snickers. I want a son, whom I will name Isaac, I want a turtle, whom I shall name Turtle. Perhaps I will have a 2nd cat too, and that cat shall be named KitKat. This is my goal, this is my endgame to life, Isaac is my endgame. Even though Isaac has not been conceived yet, I love him very much, I will do my best in life, for Isaac, for my future family. "
+      
+      
+      }
+      
+      
+      
+      
+      ,
+     
+     
+     {
+           "date": "03/07/24",
+           "content": "Today is over already?  didn't even feel like it started. damn."
+      
+      
+      }
+      
+              ,
+     
+     
+     {
+           "date": "04/07/24",
+           "content": "I almost forgot to write something for today, its becoming probable I'll forget some days, in that case just assume nothing happens. my life is on freeze rn until the job interview."
+      
+      
+      }
+      
+      
+      
+      
+             ,
+     
+     
+     {
+           "date": "05/07/24",
+           "content": "it was my brothers birthday today. if im being honest, it was bad, I feel bad for the guy. no gift at all. dad was away most of the day until 5. when he got up, all we did was go to a kfc, and got a cake on our way back. no present, no friends, a few balloons, fastfood, that was it. Then again, my birthdays are also lame, my last one was literally just a cake and money, nothing else. At least I got money, what did my brother get? nothing. I truly hope my dad will get him something soon. it makes me sad I cant do anything for him. Though I did install minecraft for him on his steam deck yesterday, he's been enjoying it, maybe we could make a world together at some point and spend time together, thats all I really can do for him, just be there. I wish I could do more, I love my brother. "
+      
+      
+      }
+      
+      
+      
+                    
+      ,
+     
+     
+     {
+           "date": "06/07/24",
+           "content": "I woke up at around 5:30 pm. nothing happened"
+      
+      
+      }
+      
+      
+      
+                     ,
+     
+     
+     {
+           "date": "07/07/24",
+           "content": "I woke up at around 4:30 pm. Im gonna try sleeping earlier today, I need a routine if im going to have a job. My mum threw out my unufirm stuff, im not sure why, it still fit me, I was hoping to wear it except without the school stuff, like the blazer and tie. Oh well, I guess I'll have to settle with a nice shirt and jeans. "
+      
+      
+      }
+      
+      
+      
+                            ,
+     
+     
+     {
+           "date": "08/07/24",
+           "content": "I want to feel genuinely accepted and wanted. sobs."
+      
+      
+      }
+      
+      
+      
+      ,
+     
+     
+     {
+           "date": "09/07/24",
+           "content": "Interview felt pretty good! I'll find out more on Friday about if im being rejected or not, hopefully not. A major downside though is how far away I need to travel, if I hired a taxi, the cost to get there and back would be more than the money I made from that shift. its 8 hours a week which I think is fine, but my dad thinks its too low for the distance and money it makes, I see where he's coming from, though theres no other options right now, everyone else ghosted me sooooo... yeah. "
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "11/07/24",
+           "content": "I forgot to write something yesterday. nothing much to say. im just having a lonely phase. sobs. I really wish I had snickers already (cat), it'll be years until I can actually have him, my parents dont like pets, plus our home is too small for one. Snickers wouldnt abandon me, Id always have snickers, snickers and I will be the bestest of friends. I hope snickers will be cuddly, I'll still love him even if he isnt. I think I'd want snickers to be a black cat."
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "12/07/24",
+           "content": "I was meant to get a response about the job today. I did not get a response. though, my status is listed as ''under consideration'', I feel like if I were to get the job they wouldve responded on the day they said they would. oh well. now I need to look for more jobs, probably get ghosted. what a disappointing day. "
+      
+      
+      }
+      
+      
+      
+      ,
+     
+     
+     {
+           "date": "13/07/24",
+           "content": "still no update on the job. I miss people I find close. sobs. "
+      
+      
+      }
+      
+      
+      
+      ,
+     
+     
+     {
+           "date": "14/07/24",
+           "content": "still no update on the job. I'm still labelled as under consideration. Im hoping fridays expected day couldnt be met and the manager doesnt work weekends. so hopefully a response tomorrow. If not then hopefully tueseday, since that'll mark a week.  "
+      
+      
+      }
+      
+         ,
+     
+     
+     {
+           "date": "15/07/24",
+           "content": "I've been letting down  friends and I feel a  bit ashamed of myself. then again, if I disappeared on these friends, would they care? not at all. so, its a bit of a mixed bag. but thats no excuse for me myself to be a bad friend. I must be better. do the right thing, for my peace of my mind and the benefit of others. I feel quite guilty. I also got rejected for the job. ):"
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "17/07/24",
+           "content": "brother got his birthday gift, some cheap tablet. sister got an ipad last year and an iphone this year. totally no favouritism going on. I dont feel happy about anything. I wake up, emptiness. lasts for the full day. occasional crying. repeat. no motivation. no job. the future is the only thing that keeps me going. life better improve. I want friends that still exist outside school. my current group just dies when theres no school. hopefully I can meet real people during university. if I dont oh well, worst case scenario I'll die anyway. same end result."
+      
+      
+      }
+      
+      
+      
+      ,
+     
+     
+     {
+           "date": "19/07/24",
+           "content": "jobs are stupid. im just gonna try volunteering and if I fail at even that, maybe im not built to work. when I live by myself, its gonna be me, snickers, and a rice cooker and air fryer. and thatll be my life. sounds depressing but better than life right now "
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "20/07/24",
+           "content": "I learnt today, that people that seem good but end up becoming bad, were never good to begin with. and I dont mean bad as in oh got into drugs or something, that when a 2 faced person shows the other face, it just means they were always like that. I experienced a lot of closure today, and I feel free, this lesson is so important to me. so much closure, and an experience like this wont hurt as bad for the future. The future seems brighter than ever now with this freedom."
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "21/07/24",
+           "content": "I went on a walk today, my stepcount today is greater than the rest of the week combined, feels good. nearly 8 thousand steps, doesnt sound like a lot but its nice to have done something. Life is depressing, I dont enjoy video games or tech stuff anymore, ive just been rotting in bed, this walk felt like escaping from that rot. If im honest, I hate my life right now, but my hope for the future is what keeps me doing. fingers crossed university is a good new beginning!"
+      
+      
+      }
+      
+      
+      
+,
+     
+     
+     {
+           "date": "26/07/24",
+           "content": "I have a dragon ball addiction. ive been watching it non stop over the last few days. im on episode 122. I have a charity interview tomorrow. tbh my motivation for work is 0, but oh well. I might as well show up"
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "27/07/24",
+           "content": "I finished dragon ball. I also had an informal interview with the british heart foundation. I got asked if I was ''alright'' and if I was ''autistic'', but to be fair I was acting a bit odd. extreme fidgeting and a goofy smile, on top of holding a bigger goofy smile, I opened my mouth at one point and there was this awkward moment betwen us. my role should be easy enough, I check if movies are scratched or not and then put a label on. sounds easy. I dunno when I'll start dragon ball Z, I might want to avoid it for a bit after my dragon ball marrathon "
+      
+      
+      }
+      
+      
+      
+      ,
+     
+     
+     {
+           "date": "29/07/24",
+           "content": "Today is dedicated to an ant called Eduardo. I saw him in the corner of my eye moving and we held a special relationship for 5 minutes, he crawled all over both my arms until he had enough and kept jumping off. my parents wanted help with bringing shopping inside and while in the kitchen eduardo jumped off, I could not find him. I learnt today how useful our hair can be, If it werent for my hair I wouldnt feel eduardo crawling around. Farewell Eduardo"
+      
+      
+      }
+      
+      
+      
+      ,
+     
+     
+           
+      
+      
+      
+     
+     
+     {
+           "date": "31/07/24",
+           "content": "volunteering made me feel better. but I still hate my life. pain is still there. nobody cares. todays an emo day.I want to die. sobs. sometimes when I try to sleep, I wish I'll never wake up. dying is scary. the idea of nothing is scary. but there is also peace in nothing. my problems and pain cant hurt me anymore in nothing. what happens if I achieve my goals but still feel empty/unhappy. what do I do then? Theres only so much you can cry. it gets stale eventually. barely any feelings. acceptance and emptiness. I dont even know what im talking about anymore haha. "
+      
+      
+      }
+      
+      ,
+      
+      {
+           "date": "04/08/24",
+           "content": "I've been thinking about how I'm essentially not loved by anyone. I've lost faith in the people around me. I realise they would never check up on me. I realise theyll all be gone within a year when high school ends. You can argue family loves me, no family does not love me. you hear things like oh people care about you, oh youre loved, thats bullshit. nobody cares. nobody at all. I dont know when Ill find peoole that do, if I ever will, but for now its on me to make life better. myself. my favourite dinosaur is the Gigantosaurus"
+      
+      
+      }
+
+
+
+,
+      
+      {
+           "date": "06/08/24",
+           "content": "sqa results day. I got straight A's, if Im being honest im surprised, I feel like I dont deserve this. My mental health was terrible during exam season, nightmares and lack of care and effort. Every exam I had made me feel icky afterwards, even though I got straight A's, I want to do better. I'll have to since im doing advanced highers now. "
+      
+      
+      },
+      
+      
+      {
+      "date": "08/08/24",
+      "content": "I have reached S+ in Garfield Kart: Furious Racing. I'm so cool. Its also a cool date, 08/08, Very cool."
+      
+      
+      }
+      
+      ,
+      
+      
+      {
+      "date": "10/08/24",
+      "content": "I finished dragon ball z kai."
+      
+      
+      }
+      
+      
+      
+      
+      
+      ,
+      
+      
+      {
+      "date": "12/08/24",
+      "content": "I have to get my volunteering time switched, school starts this week. the 5 A photo was certainly something, walk in, wait, photo, walk immediately out. This is the most depressed I've felt going back to school, ugh. hopefully a week or two can kick me back into being usual me. "
+      
+      
+      }
+      
+      
+      ,
+      
+      
+      {
+      "date": "15/08/24",
+      "content": "I feel quite disturbed and tense. I woke up twice during the night due to nightmares. I cant be motivated for anything, its like im burnt out on life/existence, even school, no motivation for any of my subjects, even computing. this is by far the worst year I had for my mental health. so much pain, nobody knows/cares. ):"
+      
+      
+      }
+      
+      
+      
+      ,
+      
+      
+      {
+      "date": "18/08/24",
+      "content": "Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay Mark McKay "
+      
+      
+      }
+      
+      
+      ,
+      
+      
+      {
+      "date": "21/08/24",
+      "content": "I kinda accidentally got myself into doing advanced higher mathematics of mechanics. I sent an email yesterday rambling to the main maths apps teacher about our school not offering advanced higher statistics. we really should, It sounds like a good qualification to have and seems like the next step after higher applications of maths. higher apps seems really popular at my school, makes no sense not having advanced statistics. I also just naturally asked why dont we teach advanced mechanics, just out of curiosity, that part of my email wasnt replied to, but im assuming the message was passed onto head of maths. because first thing into maths she brought up my interest in advanced statistics and then proceeded to find a way that I could do advanced mechanics. Now I dropped data science and am doing advanced mechanics."
+      
+      
+      }
+      
+      ,
+      
+      {
+      "date": "30/08/24",
+      "content": "im updating this diary less, theres just not much to talk about. though today I had a higher apps test and this guy said a minute into the teat 'I dunno whar a half year is', its so silly, he had a week to figure everything out and even 5 minutes before the test to ask anything. higher apps has been a joke so far. also my dad might be potentailly being sued over loans so thats great. im still disturbed. this has really not been my year. "
+      
+      
+      }
+      
+      
+      
+      ,
+      
+      {
+      "date": "09/09/24",
+      "content": "I am furious. as it turns out Mr McAfee does not truly love maths despite being a maths teacher. he simply just does it to have a stable job. this is treason against mathematics, without passion for the subject the teacher does not deserve to teach. I feel backstabbed but I do understand, if I were him I'd do the same to ensure the best for my family but this treachery still hurts.  "
+      
+      
+      }
+      
+      
+      ,
+      
+      {
+      "date": "12/09/24",
+      "content": "I'm a maths ambassador now. I get to assist my school with its maths cult so thats pretty cool. my mechanics teacher said brute forcing past papers should get me a C, but an A would be difficult. I'm changing my method of dealing with mechanics, so far ive just been using unit notes but the unit notes kinda suck. so im switching to slides, and blue book. if slides also dont work out I'll try youtube, hopefully some old covid videos are up there. if that also doesnt work out, oh well guess I'll just take the C. "
+      
+      
+      }
+      
+      
+      ,
+      
+      {
+      "date": "19/09/24",
+      "content": "its been a week since I updated this, I've been solely working on a pretty major update for this site, so diary hasn't been on my mind. I've found out today I'm getting a subject award for higher physics, its a pleasant surprise as I wasn't even expecting straight A's, let alone a subject award in one of them. I'm surprised its physics though, I usually did good but never exceptional, I can only assume everyone else did terrible if its ME thats getting the subject award. I wont complain though, people have this stereotype of physics being really hard so a subject award in it is quite cool. In terms of updates for this site, I've got a prototype for accounts atm which is nearing completion, I also want to slightly restructure the home page. once accounts are deployed I can work on some major serverside projects which will be pretty cool!"
+      
+      
+      }
+      
+      
+      
+      
+      
+      ,
+      
+      {
+      "date": "27/09/24",
+      "content": "I have finally figured out what I'd name my hypothetical daughter. In case Isaac is not possible, then I shall name the girl Ira. Ira is symbolism for i, imaginary number in maths. it pairs well too with Isaac, whom is named after my favourite scientist Isaac Newton."
+      
+      
+      }
+      
+      
+      ,
+      
+      {
+      "date": "28/09/24",
+      "content": "I swear, every period without school which is > 2 days, leads to thoughts over self worth. Its incredibly lonely. feels like nobody cares about you. I tell myself I dont care that nobody cares, to cope. I'll tell myself I dont want people to care, I'll just do what I'll want, and thatll make me happy. I wonder how long this thought process will last.  "
+      
+      
+      }
+      
+      
+      
+      ,
+      
+      {
+      "date": "29/09/24",
+      "content": "today has felt emotionally tense. breathing heavily, discomforted by thinking of the past. It gets better apparently, I want that better to be soon. I've realised Ira and Isaac hold an alphabetical connection, what comes after R is S, so when ordered alphabetically, Isaac and Ira would be together. that's pretty cool."
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "02/10/24",
+           "content": "didnt know what a placenta was, computing teacher taught me it saying its a usb port and the babies cable plugs into it. Genius. was discussing some guys applied maths phd to do with some nutrient % for cows placentas. very obscure."
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "08/10/24",
+           "content": "Liam Coyle wore a dark green shirt today. I've never seen him wear this shirt before. Tbh I didn't like the colour, I hope he avoids wearing it. All hail Stephen Nugent. "
+      
+      
+      }
+      
+      
+      
+      ,
+     
+     
+     {
+           "date": "10/10/24",
+           "content": "how to matter?"
+      
+      
+      }
+      
+      
+      
+             
+      ,
+     
+     
+     {
+           "date": "11/10/24",
+           "content": "Hi Ms Chrystall, there is personal stuff in here but nothing to worry about!. anyways, So, decided json isnt a suitable method of storing user data, so switcbing to databses. By the end of  october I want to succesfully create randomly generating rounding questions and subtraction questions involving negative numbers. I already have a simple foundation for generating addition questions, so this seems like a reasonable goal to set. "
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "13/10/24",
+           "content": "It would be funny to do a postgraduate masters in something completely random and irrelevant to you after doing a PhD. imagine an honours in software engineering, PhD in computer science and then having a masters in philosophy, or dinosaur studies. would seem goofy to share if you remain in that tech space."
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "04/01/25",
+           "content": "such a long time since I've updated this. I was taking a break from my website, my diary went on pause as I wanted to fully focus on developing a whole server side backend with a user accounts system + cookies, I wanted it to integrate this system with any future web projects. Unfortunately this massive update was lost and thus lost a lot of motivation for this site. I dont know when I'll restart backend development but it wont be soon. not much has happened, I have an unconditional offer at the university of edinburgh and my motivation for high school plummeted. itll be interesting writing 25 for the year date now instead of 24. anyhow, welcome back diary!!!"
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "25/01/25",
+           "content": "life isnt fair. I feel like I lost the lottery of birth, while yes I could have been born into a much worse situatuon, being poor in a less than minimum wage household is still a loss. nobody appreciates your potential or understands you as a person in your family either, it all jusr sucks. I have high potential yet life feels miserable. the only thing that keeps me going is my hope things will get better, but even if things do get better will that ever fully heal the pain up to this point? no, never. even igoring losing the birth lottery, even deeper personal struggles makes it hard to live with yourself, the damage might feel better but itll never fully go away. what good is life if youre never truly at peace"
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "05/02/25",
+           "content": "I really want to be dead right now. its hard to live with yourself. nobody actually cares about you. you just exist to be miserable. "
+      
+      
+      }
+      ,
+     
+     
+     {
+           "date": "16/02/25",
+           "content": "I am batman."
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "22/02/25",
+           "content": "I dont really know why, anxiety has been going off this week quite often. sometimes literally nothing is happening, im walking with my friend but it decides to go off anyway, I can hear the rhythm of my heart, its weird. "
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "04/04/25",
+           "content": "Sophie Sophie from Sophie land is my friend :3"
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "06/04/25",
+           "content": "I really like the thought of playing video games in person. imagine waiting for something to release together, staying up until midnight for it to launch and just sitting down on the sofa, and just gushing over what youve waited for. If I ever had kids, I like the thought of them being unaware of upcoming games, so on random days I could just surprise them with something new, sitting together, bonding over video games, such a lovely thought to me. As cliche as it is, If I have kids I'd want to try my best to give them what I never had but felt was needed. " 
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "07/04/25",
+           "content": "some electrical dude randomly showed up. nobody was alerted of his visit, guy was cheery though. like admirably cheery, was having the time of his life counting the sockets, whistling throughout his full visit. was a chill guy, he used lingo such as 'cheers my man'. I wish I could be as cheery as that guy whenever I end up in the miserable job loop." 
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "19/04/25",
+           "content": "I want to eat garlic bread with Sophie." 
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "15/6/25",
+           "content": "I love you"
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "20/6/25",
+           "content": "I saved a slug today. it was very scary, it was in my sink. a magical force said I was not allowed to kill it before removing it, so I shakingly got a bunch of tissues and relocated it to the outside world. I shall name this slug Andrew, may this day be in his memory. God Speed Andrew"
+      
+      
+      }
+      
+      
+      ,
+     
+     
+     {
+           "date": "22/6/25",
+           "content": "My Tomodachi life island has to be broken. literally nothing happens, then in the span of 2 days I get like 3/4 relationships and 2 weddings. the relationships usually involve family members or animals. This game is fucked. Jess a weird island I guess "
+      
+      
+      }
+      
+      ,
+     
+     
+     {
+           "date": "26/6/25",
+           "content": "today marks the 1 year anniversary of this diary. this year has been pretty fucking miserable. this website lost a lot of functionality due to my incompetence. I had many emo periods. my friend group has by this point essentially died. sophie sophie from sophie land likely wont be having garlic bread with me. jess you wait though, to celebrate the anniversary, in the coming days users will be able to add their own diaries that they can share with their friends, or just write to themselves. "
+      
+      
+      }
+      
+    ]
+
+  }
+
+  function update(){
+
+  var date = document.getElementById("diary-title")
+  var content = document.getElementById("diary-content")
+  date.textContent = dates.data[count].date;
+  content.textContent = dates.data[count].content;
+
+
+
+  }
+
+  function nextDay(){
+
+    if (count < dates.data.length -1){
+
+    count = count + 1
+
+
+    }
+
+    else{
+      count = 0
+    }
+
+    console.log(count,dates.data.length)
+    var date = document.getElementById("diary-title")
+    var content = document.getElementById("diary-content")
+    date.textContent = dates.data[count].date;
+    content.textContent = dates.data[count].content;
+  }
+
+  function previousDay(){
+
+    if (count > 0){
+    count = count - 1
+
+
+    }
+
+    else{
+      count = dates.data.length -1 
+    }
+
+    console.log(count,dates.data.length)
+    var date = document.getElementById("diary-title")
+    var content = document.getElementById("diary-content")
+    date.textContent = dates.data[count].date;
+    content.textContent = dates.data[count].content;
+  }
+</script>
+
+
+
+<body onload="update();loading();">
+
+  <div class="header-stuff">
+    <div id="riyan">
+      <h2 class="head">Riyan's Domain</h2>
+    </div>
+    <div id="home">
+      <a href="index.html">
+        <h2 class="head">Home</h2>
+      </a>
+    </div>
+
+    <div id="projects">
+      <a href="index.html#project-title" id="project-content-link">
+        <h2 class="head">Projects</h2>
+      </a>
+    </div>
+    <div id="diary-nav">
+      <a href="Diary.html" id="diary-content-link">
+        <h2 class="head">Diary/Logs</h2>
+      </a>
+    </div>
+
+
+
+    <div class="dropdown" id="option-nav">
+      <a class="dropbtn">
+        <h2> Options</h2>
+      </a>
+      <div class="dropdown-content">
+        <h2> <a onclick="changeTheme()" id="colourtoggle">Dark Mode</a> </h2>
+
+      </div>
+    </div>
+
+    
+  </div>
+
+  <div class="main-content">
+    <div id="about">
+
+      <h1 class="title"> Diary </h1>
+
+      <section id="diary">
+
+        <h2 id="diary-title"  onload="update()">  </h2>
+
+        <div id = "arrows">
+          <h2>
+            <i class="fa-solid fa-arrow-left fa-xl" id="leftarrow" onclick="previousDay()"></i>
+            <i class="fa-solid fa-arrow-right fa-xl" id="rightarrow" onclick="nextDay()"></i>
+          </h2>
+         </div>
+
+      <br>
+      <h3 id="diary-content" style="transition-duration:0.1s;"></h3>
+      </section>
+
+
+
+
+
+
+    </div>
+  </div>
+
+
+  <div class="footer">
+    <div class="footer-content">
+
+      <h1 class="title">Socials</h1>
+
+      <a href=https://discordapp.com/users/656171509546745871>
+        <h3 class="footer-link"> <i class="fa-brands fa-discord"></i> Discord</h3>
+      </a>
+      <a href="https://github.com/ReeYan69">
+        <h3 class="footer-link"><i class="fa-brands fa-github"></i> GitHub</h3>
+      </a>
+      <a href="https://steamcommunity.com/profiles/76561199174729937/">
+        <h3 class="footer-link"><i class="fa-brands fa-steam"></i> Steam</h3>
+      </a>
+    </div>
+    <div class="footer-content">
+
+      <h1 class="title">Credits</h1>
+      <div class="footer-link">
+        <h3>© Riyan's Domain 2023</h3>
+        <h3>Made with  <i class="fa-solid fa-heart fa-beat" id="heart"></i></h3>
+        <h3>- Riyan</h3>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+  <!DOCTYPE html>
+</body>
+
+</html>
+

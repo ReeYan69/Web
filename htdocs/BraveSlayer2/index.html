@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title> BraveSlayer II</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link rel="icon" href="playl.ico">
+  <meta name="description"
+    content="Play BraveSlayer II, the greatest clicker game known to man. Go be the greatest warrior ever, collect gold, level up and buy yourself some autoclickers."
+    </meta>
+  <meta name="google-site-verification" content="Fc4-ybNpZMyMTqhJ6tKp0tLL1Is2fkqQsUjFzk9d8Mk" />
+</head>
+<script>
+  function loading() {
+    document.getElementById('points').innerHTML = JSON.parse(localStorage.getItem('gold'));
+    document.getElementById('level').innerHTML = JSON.parse(localStorage.getItem('level'));
+
+    if (localStorage.getItem("gold") === null) {
+      localStorage.setItem('gold', JSON.stringify(0));
+      localStorage.setItem('level', JSON.stringify(1));
+      localStorage.setItem('autoclick', JSON.stringify(0));
+      document.getElementById('points').innerHTML = JSON.parse(localStorage.getItem('gold'));
+      document.getElementById('level').innerHTML = JSON.parse(localStorage.getItem('level'));
+    }
+    if (localStorage.getItem("price1") === null) {
+      localStorage.setItem('price1', JSON.stringify(100));
+      localStorage.setItem('price2', JSON.stringify(500));
+      localStorage.setItem('price3', JSON.stringify(3000));
+      localStorage.setItem('price4', JSON.stringify(15000));
+      document.getElementById('price1').innerHTML = JSON.parse(localStorage.getItem('price1')) + " gold";
+      document.getElementById('price2').innerHTML = JSON.parse(localStorage.getItem('price2')) + " gold";
+      document.getElementById('price3').innerHTML = JSON.parse(localStorage.getItem('price3')) + " gold";
+      document.getElementById('price4').innerHTML = JSON.parse(localStorage.getItem('price4')) + " gold";
+    }
+
+
+    document.getElementById('price1').innerHTML = JSON.parse(localStorage.getItem('price1')) + " gold";
+    document.getElementById('price2').innerHTML = JSON.parse(localStorage.getItem('price2')) + " gold";
+    document.getElementById('price3').innerHTML = JSON.parse(localStorage.getItem('price3')) + " gold";
+    document.getElementById('price4').innerHTML = JSON.parse(localStorage.getItem('price4')) + " gold";
+
+
+
+  }
+</script>
+
+<body onload="loading()">
+
+
+  <script>
+    shop = false
+    firstclick = 0
+    exp = 0
+    autoclick = JSON.parse(localStorage.getItem('autoclick'));
+    level = JSON.parse(localStorage.getItem('level'));
+
+    points = JSON.parse(localStorage.getItem('gold'));
+    function sleep(ms) {
+      return new Promise(resolve => setTimeout(resolve, ms));
+    }
+
+    async function attack() {
+      var swoosh = new Audio('attack.mp3');
+      swoosh.volume = 0.1
+
+      if (localStorage.getItem("gold") === null || localStorage.getItem("level") === null || localStorage.getItem("autoclick") === null) {
+        localStorage.setItem('gold', JSON.stringify(0));
+        localStorage.setItem('level', JSON.stringify(1));
+        localStorage.setItem('autoclick', JSON.stringify(0));
+      }
+
+
+      var monsters = ["m2.png", "poop.png", "eye.png", "slime.png", "m2.png", "poop.png", "eye.png", "slime.png"]
+      const random = Math.floor(Math.random() * monsters.length);
+
+      document.getElementById("level").innerHTML = level;
+
+      exp = exp + Math.floor(Math.random() * 10);
+      document.getElementById("exp").innerHTML = exp;
+
+
+      points = points + level
+      document.getElementById("points").innerHTML = points;
+
+      swoosh.play();
+      document.getElementById("monster").src = monsters[random];
+
+      if (exp > level * 100) {
+        level = level + 1
+        exp = 0
+        document.getElementById("exp").innerHTML = exp;
+        document.getElementById("level").innerHTML = level;
+        localStorage.setItem('level', JSON.stringify(level));
+
+      }
+      if (firstclick === 0) {
+        firstclick = 1
+        while (true) {
+          localStorage.setItem('autoclick', JSON.stringify(autoclick));
+          points = parseInt(document.getElementById('points').innerHTML)
+          points = points + autoclick
+          document.getElementById("points").innerHTML = points;
+          document.getElementById("GPS").innerHTML = autoclick;
+          localStorage.setItem('gold', JSON.stringify(points));
+          await sleep(1000)
+        }
+      }
+
+
+    }
+
+    async function SHOP() {
+      var pop_open = new Audio('pop_open.mp3');
+
+      var pop_close = new Audio('pop_close.wav');
+
+      if (shop === false) {
+
+        shop = true
+        pop_open.play();
+        document.getElementById("shop").style.visibility = "visible";
+
+      }
+      else {
+        shop = false
+        pop_close.play();
+        document.getElementById("shop").style.visibility = "hidden";
+      }
+    }
+
+
+    async function buyautoclick() {
+      autoclick = JSON.parse(localStorage.getItem('autoclick'));
+      var purchase = new Audio('chaching.mp3');
+      price = JSON.parse(localStorage.getItem('price1'));
+      points = parseInt(document.getElementById('points').innerHTML)
+      if (points >= price) {
+        purchase.play();
+        autoclick = autoclick + 5
+
+
+        points = points - price
+        document.getElementById("points").innerHTML = points;
+        price = price * 1.2
+        price = Math.round(price)
+        localStorage.setItem('price1', JSON.stringify(price));
+
+        document.getElementById("price1").innerHTML = price + " gold";
+      }
+    }
+
+    async function buysuperautoclick() {
+      var purchase = new Audio('chaching.mp3');
+      price = JSON.parse(localStorage.getItem('price2'));
+      points = parseInt(document.getElementById('points').innerHTML)
+      if (points >= price) {
+        purchase.play();
+        autoclick = autoclick + 15
+
+
+
+        points = points - price
+        document.getElementById("points").innerHTML = points;
+        price = price * 1.2
+        price = Math.round(price)
+        localStorage.setItem('price2', JSON.stringify(price));
+        document.getElementById("price2").innerHTML = price + " gold";
+      }
+    }
+    async function buysoldier() {
+      var purchase = new Audio('chaching.mp3');
+      price = JSON.parse(localStorage.getItem('price3'));
+      points = parseInt(document.getElementById('points').innerHTML)
+      if (points >= price) {
+        purchase.play();
+        autoclick = autoclick + 60
+
+
+
+        points = points - price
+        document.getElementById("points").innerHTML = points;
+        price = price * 1.2
+        price = Math.round(price)
+        localStorage.setItem('price3', JSON.stringify(price));
+        document.getElementById("price3").innerHTML = price + " gold";
+      }
+    }
+
+    async function buysupersoldier() {
+      var purchase = new Audio('chaching.mp3');
+      price = JSON.parse(localStorage.getItem('price4'));
+      points = parseInt(document.getElementById('points').innerHTML)
+      if (points >= price) {
+        purchase.play();
+        autoclick = autoclick + 300
+
+
+
+        points = points - price
+        document.getElementById("points").innerHTML = points;
+        price = price * 1.2
+        price = Math.round(price)
+        localStorage.setItem('price4', JSON.stringify(price));
+        document.getElementById("price4").innerHTML = price + " gold";
+      }
+    }
+    function reset() {
+
+      localStorage.setItem('gold', JSON.stringify(0));
+      localStorage.setItem('level', JSON.stringify(1));
+      localStorage.setItem('autoclick', JSON.stringify(0));
+      localStorage.setItem('price1', JSON.stringify(100));
+      localStorage.setItem('price2', JSON.stringify(500));
+      localStorage.setItem('price3', JSON.stringify(3000));
+      localStorage.setItem('price4', JSON.stringify(15000));
+
+      location.reload(true)
+    }
+
+
+  </script>
+
+  <div id="levels">
+    <h3>Level:</h3>
+    &nbsp;
+    <h3 id="level">1</h3>
+    <h3 id="exp">0</h3>
+
+  </div>
+  <div id="gps">
+    <h3 id="GPS">0</h3>
+    &nbsp;
+    <h3 id="level">g/s</h3>
+
+  </div>
+  <center>
+
+
+    <img src="logo.png">
+    <br> <br>
+    <hr> <br><br>
+    <div id="main">
+      <div id="gold">
+        <h2> GOLD:</h2>
+
+        <h2 id="points">0</h2>
+      </div>
+      <br>
+      <img src="m2.png" id="monster" onclick="attack();" width=15% />
+
+
+    </div>
+    <br clear="">
+
+
+    <div id="shopicon">
+      <img src="shop.png" height="100" width="100" onclick="SHOP();">
+    </div>
+
+    <div id="shop">
+      <h3> Shop</h3>
+      <br>
+      <img src="click.png" height="35" width="35" onclick="buyautoclick()">
+      <h4> Autoclick</h4>
+      <h5 id="price1"> 100 gold</h5>
+      <h6> gains 5g/s</h6>
+      <br>
+      <img src="click.png" height="50" width="50" onclick="buysuperautoclick()">
+      <h4>Super Autoclick</h4>
+      <h5 id="price2"> 500 gold</h5>
+      <h6> gains 15g/s</h6>
+
+      <br>
+      <img src="soldier.png" height="37" width="37" onclick="buysoldier()">
+      <h4>Soldier</h4>
+      <h5 id="price3"> 3000 gold</h5>
+      <h6> gains 60g/s</h6>
+      <br>
+      <img src="soldier.png" height="50" width="50" onclick="buysupersoldier()">
+      <h4>Super Soldier</h4>
+      <h5 id="price4"> 15000 gold</h5>
+      <h6> gains 300g/s</h6>
+    </div>
+
+  </center>
+  <div id="reset">
+    <img src="reset.png" onclick="reset()" height=8% width=10%>
+    <a href="\index.html"> <img src="rlogo.png"  height=8% width=10%> </a>
+  </div>
+
+</body>
+
+</html>

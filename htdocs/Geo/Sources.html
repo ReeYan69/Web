@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Geo</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+
+
+  <script>
+    function changeCSSFilePath(path, newPath) {
+      const cssLink = document.querySelector(path);
+      cssLink.href = newPath;
+    }
+    function changetheme() {
+
+      // Get the image element by its id'
+      const imgElement = document.getElementById('hometoggle');
+      const currentSrc = imgElement.getAttribute('src');
+
+      console.log(currentSrc);
+
+      if (currentSrc === "icons/moon.png") {
+        changeCSSFilePath('link[href="style.css"]', "styledark.css");
+        imgElement.setAttribute('src', 'icons/sun.png');
+      }
+
+      else if (currentSrc === "icons/sun.png") {
+        changeCSSFilePath('link[href="styledark.css"]', "style.css");
+        imgElement.setAttribute('src', 'icons/moon.png');
+
+
+      }
+    }
+
+  </script>
+</head>
+
+<body>
+  <div class = "top"> 
+    <header>
+  
+      <img src="icons/moon.png" id="hometoggle" onclick="changetheme();" height=6% width=2.7%>
+      <h1 class="title">Data Sources</h1>
+      <h2 class="subtitle">API's and Stuff</h2>
+  
+  
+    </header>
+  
+    <nav> 
+      <a href="index.html"> <h3 class="link">Home</h3> </a>
+      <a href="practice.html"><h3 class="link">Data</h3></a>
+     
+    </nav>
+  </div>
+
+  <main>
+    <section>
+      <h4>The world changes all the time, change needs to be updated. In order to keep Geo up to date with its data, it relies on <a href ="https://restcountries.com"> Rest Countries API</a>. Rest Countries provides Geo with all its country data (as of 13/06/23). You might be thinking what an "API" is, to give a simpification its a magical thing which allows computers to communicate with computers.</h4>
+      
+    </section>
+
+
+    <div id = "logo"> 
+    <a href="/index.html"> <img src ="rlogo.png"> </a>
+    </div>
+  </main>
+</body>
+
+
+</html>
+
+
+
+<style>
+
+  @media only screen and (max-width: 600px) {
+
+  #hometoggle{
+
+    height:10%;
+    width:13%;
+  }
+
+
+
+  #logo{
+
+    position:fixed;
+    bottom:50px;
+    left:10px;
+    width:8%;
+    height:8%;
+  }
+
+
+
+	body{width:103%}
+
+     .country-items {
+	margin-top:25rem;
+        display: inline;
+          
+        height: 90%;  
+        width:80%;
+        border-radius: 2rem;
+        background-color: #fffffa;
+
+
+      }
+
+
+
+	nav{
+	width:100%;
+
+	}
+
+	
+	h4{font-size:70%}
+  }
+</style>

@@ -1,0 +1,173 @@
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <script src="https://kit.fontawesome.com/f83b229ef4.js" crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <meta name="description" content="Riyan's Domain serves as a hub for some of my projects" <="" meta="">
+  <link href="style.css" rel="stylesheet" type="text/css" id="cssPath" />
+  <title>Riyan's Domain</title>
+  <link rel="icon" href="images/R.png" height=50% width=50%>
+
+
+
+</head>
+
+ <script>
+
+    function changeCSS(head, newcss) {
+
+      head.setAttribute("href", newcss)
+    }
+
+
+    function loading() {
+    
+      if (localStorage.getItem("colourMode") === null) {
+        localStorage.setItem('colourMode', "style.css");
+      }
+
+   
+      var cssPath = localStorage.getItem("colourMode");
+
+     
+      var header = document.getElementById("cssPath");
+
+
+      console.log(localStorage.getItem("colourMode"))
+      header.setAttribute("href", localStorage.getItem("colourMode"))
+
+
+      console.log(localStorage.getItem("colourMode"))
+      if (localStorage.getItem("colourMode") == "style.css") {
+
+
+        document.getElementById("colourtoggle").textContent = "Light Mode"
+      }
+
+      else {
+
+        console.log("ji")
+        document.getElementById("colourtoggle").textContent = "Dark Mode"
+
+      }
+    }
+
+    function changeTheme() {
+
+      button = document.getElementById("colourtoggle")
+
+
+      if (button.textContent == "Light Mode") {
+
+        localStorage.setItem('colourMode', "styleLight.css");
+        button.textContent = "Dark Mode"
+        header = document.getElementById("cssPath")
+        changeCSS(header, localStorage.getItem("colourMode"))
+      }
+
+      else if (button.textContent == "Dark Mode") {
+
+        localStorage.setItem('colourMode', "style.css");
+        button.textContent = "Light Mode"
+        header = document.getElementById("cssPath")
+        changeCSS(header, localStorage.getItem("colourMode"))
+      }
+
+    }
+
+  </script>
+
+
+<body onload="update();loading();">
+
+  <div class="header-stuff">
+    <div id="riyan">
+      <h2 class="head">Riyan's Domain</h2>
+    </div>
+    <div id="home">
+      <a href="index.html">
+        <h2 class="head">Home</h2>
+      </a>
+    </div>
+
+    <div id="projects">
+      <a href="index.html#project-title" id="project-content-link">
+        <h2 class="head">Projects</h2>
+      </a>
+    </div>
+    <div id="diary-nav">
+      <a href="Diary.html" id="diary-content-link">
+        <h2 class="head">Diary/Logs</h2>
+      </a>
+    </div>
+
+
+
+    <div class="dropdown" id="option-nav">
+      <a class="dropbtn">
+        <h2> Options</h2>
+      </a>
+      <div class="dropdown-content">
+        <h2> <a onclick="changeTheme()" id="colourtoggle">Dark Mode</a> </h2>
+
+      </div>
+    </div>
+
+    
+  </div>
+
+  <div class="main-content">
+    <div id="about">
+
+      <h1 class="title"> Flappy Bird With A Gun </h1>
+        <iframe src="FlappyBird/index.html" width="1100" height="620" frameborder="0"></iframe>
+
+
+
+
+
+    </div>
+  </div>
+
+
+  <div class="footer">
+    <div class="footer-content">
+
+      <h1 class="title">Socials</h1>
+
+      <a href=https://discordapp.com/users/656171509546745871>
+        <h3 class="footer-link"> <i class="fa-brands fa-discord"></i> Discord</h3>
+      </a>
+      <a href="https://github.com/ReeYan69">
+        <h3 class="footer-link"><i class="fa-brands fa-github"></i> GitHub</h3>
+      </a>
+      <a href="https://steamcommunity.com/profiles/76561199174729937/">
+        <h3 class="footer-link"><i class="fa-brands fa-steam"></i> Steam</h3>
+      </a>
+    </div>
+    <div class="footer-content">
+
+      <h1 class="title">Credits</h1>
+      <div class="footer-link">
+        <h3>© Riyan's Domain 2023</h3>
+        <h3>Made with  <i class="fa-solid fa-heart fa-beat" id="heart"></i></h3>
+        <h3>- Riyan</h3>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+  <!DOCTYPE html>
+</body>
+
+</html>
+

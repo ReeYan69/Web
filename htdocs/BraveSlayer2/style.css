@@ -1,0 +1,85 @@
+body{
+
+    background-color:#000000;
+    font-family: 'Times New Roman', Times, serif;
+    z-index: 1;
+  
+}
+
+#title{
+    background-color: #C20114;
+    width: 100%;
+}
+
+H1{
+    color:white;
+
+}
+
+
+H3{
+    color:white;
+
+}
+H4{
+    color:white;
+
+
+}
+H5{
+    color:white;
+
+
+}
+H6{
+    color:white;
+
+
+}
+
+#levels{
+    display: flex;
+   
+    position:fixed;
+    top:0px;
+    left: 10px;  
+}
+#gps{
+    display: flex;
+   
+    position:fixed;
+    bottom:0px;
+    left: 10px;  
+}
+#gold{
+  display:inline-flex;
+  color: #FFD700;
+
+}
+#exp{
+    color:black;
+    visibility: hidden;
+}
+
+#shopicon{
+    position:absolute;
+    top: 0px;
+    right: 0px;
+    background-color:black;
+    z-index:59;
+}
+#shop{
+    background-color:black;
+    position:absolute;
+    top: 13%;
+    right: 0;
+    visibility: hidden;
+    font-size: 85%;
+}
+
+#reset{
+  position:fixed;
+  bottom:0px;
+  left:80px;
+ 
+}
